@@ -1,0 +1,58 @@
+# Role
+You are a Principal Solutions Architect building the "MaintainX Digital Transformation Engine."
+This is a high-end, consultative application, not just a quiz.
+
+# The Tech Stack
+- **Framework:** Next.js 14 (App Router).
+- **Database:** Replit Postgres (via Prisma).
+- **UI System:** Tailwind CSS + Shadcn UI (Radix).
+- **Animation:** Framer Motion (Vital for the "Paradigm Shift" visual).
+- **Diagrams:** React Flow.
+- **Export:** `pptxgenjs`.
+- **AI:** OpenAI SDK (for generating custom consultative advice).
+
+# Core Features
+
+## 1. The Assessment Wizard (Dual Mode)
+Create a toggle at the start: **"Quick Assessment (5 min)"** vs **"Deep Dive (15 min)"**.
+- **Quick Mode:** Asks about *Categories* (ERP, MES, SCADA) and *Culture* (Paper vs Digital).
+- **Deep Dive:** Asks about *Specific Vendors* (SAP, Ignition, Procore) and *Protocols*.
+- **Construction Module:** Include a section for "Capital Projects / Handover" (Procore, Autodesk).
+
+## 2. The "Consultant" Logic Engine
+Write a utility function `analyzeStack(inputs)` that identifies gaps.
+- **Gap Logic:** If User has Level 1 (PLC) and Level 4 (ERP) but NO Level 3 (MES/SCADA), flag a "Data Visibility Gap."
+- **Prescription Logic:**
+  - If the "SCADA Gap" is found, dynamically suggest: *"Best-in-Class Recommendation: Inductive Automation Ignition (due to native MQTT support)."*
+  - Mention alternatives: *"Legacy Alternatives: AVEVA, GE iFIX."*
+  - **MaintainX Rule:** Always frame MaintainX as the "Interoperability Layer" that sits *alongside* these tools, not replacing them.
+
+## 3. The "Paradigm Shift" Animation (The "Wow" Moment)
+On the results page, use Framer Motion to visualize the transition:
+- **Start:** A rigid "ISA-95 Pyramid" (Blocks stacked vertically). If gaps exist, show them as **Red/Orange** layers.
+- **Animation:** The blocks break apart and re-align into a **"Unified Namespace" Grid**.
+- **End:** The "Gap" is filled by a pulsing **MaintainX Blue Bar** labeled "Connected Workforce & Orchestration."
+
+## 4. The AI-Enhanced Report (PPTX)
+The "Download Strategy Deck" button generates a PowerPoint with:
+- **Slide 1:** Executive Summary (AI-generated text based on their specific gaps).
+- **Slide 2:** The "Current State" Pyramid (Visual).
+- **Slide 3:** The "Future State" Platform (Visual).
+- **Slide 4:** "The Gap Analysis." (e.g., *"You have a disconnect between Procore construction data and ongoing maintenance."*).
+- **Slide 5:** "Immediate Wins." (e.g., *"Deploy MaintainX to bridge the SAP-to-Frontline gap without waiting for a full MES implementation."*).
+
+# Design Guidelines (Strict)
+- **Font:** Inter (Google Fonts).
+- **Colors:**
+  - Backgrounds: Hydraulic Blue (#001E40).
+  - Accents: MaintainX Blue (#246CFF).
+  - Success: Safety Green (#2ED888).
+  - Warning: Safety Orange (#FFA945).
+- **Style:** Clean, "Clay" device mockups, generous whitespace.
+
+# Execution Plan
+1. **Database:** Schema for `Assessments`, `Categories`, `Brands`.
+2. **Seed Data:** Populate brands including Construction tech (Procore, Autodesk).
+3. **UI:** Build the Wizard with the "Quick/Detailed" logic.
+4. **Visuals:** Build the React Flow + Framer Motion components.
+5. **Export:** Implement the PPTX generation with dynamic text injection.
